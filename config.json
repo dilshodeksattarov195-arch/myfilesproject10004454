@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartparse",
+        "uuid": 4275840,
+        "checksum": "e447z"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
